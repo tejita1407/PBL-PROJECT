@@ -1,0 +1,177 @@
+/* CSS VARIABLES (Syllabus: CSS Custom Properties) */
+
+:root{
+
+--wood:#7b4b2a;
+--lightwood:#c79a6b;
+--bg:#f6f2ec;
+--text:#2e1a06;
+
+}
+
+
+/* DARK MODE VARIABLES */
+
+.dark{
+
+--bg:#1c1c1c;
+--text:#f1f1f1;
+}
+
+
+/* BODY */
+
+body{
+
+margin:0;
+font-family:Georgia,serif;
+background:var(--bg);
+color:var(--text);
+
+}
+
+
+/* HEADER */
+
+header{
+
+background:var(--wood);
+color:white;
+padding:20px;
+text-align:center;
+
+}
+
+
+/* NAVIGATION FLEXBOX */
+
+nav{
+
+display:flex;
+justify-content:center;
+gap:20px;
+
+}
+
+
+/* LINKS */
+
+nav a{
+
+color:white;
+text-decoration:none;
+font-weight:bold;
+
+}
+
+
+/* HOVER EFFECT */
+
+nav a:hover{
+
+color:var(--lightwood);
+
+}
+
+
+/* HERO */
+
+.hero{
+
+text-align:center;
+padding:40px;
+
+}
+
+
+/* FORM BOX */
+
+.recommend-box{
+
+background:var(--lightwood);
+padding:30px;
+margin:40px auto;
+width:300px;
+border-radius:10px;
+
+}
+
+
+/* BUTTON */
+
+button{
+
+background:var(--wood);
+color:white;
+border:none;
+padding:10px;
+cursor:pointer;
+
+}
+
+
+/* RESULTS GRID */
+
+.results{
+
+display:grid;
+
+/* CSS GRID (Syllabus) */
+
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+
+gap:20px;
+
+padding:20px;
+
+}
+
+
+/* BOOK CARD */
+
+.book-card{
+
+background:white;
+padding:15px;
+border-radius:10px;
+text-align:center;
+
+
+/* TRANSITION */
+
+transition:transform 0.3s;
+
+}
+
+
+/* HOVER ANIMATION */
+
+.book-card:hover{
+
+transform:scale(1.05);
+
+}
+
+
+/* BOOK IMAGE */
+
+.book-card img{
+
+width:100%;
+height:200px;
+object-fit:cover;
+
+}
+
+
+/* MEDIA QUERY (Responsive design) */
+
+@media(max-width:600px){
+
+nav{
+
+flex-direction:column;
+
+}
+
+}
